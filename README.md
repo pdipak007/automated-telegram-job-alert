@@ -1,4 +1,4 @@
-#  Automated Telegram Job Alert Bot (Cloud & DevOps Roles)
+#  Automated Telegram Job Alert Bot 
 
 This Python-based Telegram bot automatically sends Cloud & DevOps job links to Telegram every day at 9:00 PM. It fetches only jobs posted in the last 24 hours, so even if your PC was off for 2–3 days, it will send only fresh links when it runs.
 
